@@ -178,3 +178,39 @@ Built as a practical no-code automation project to demonstrate workflow design, 
 ---
 
 *This project is intended as a demonstration of an automated customer support workflow. It does not currently implement a complete enterprise ticketing or SLA management platform.*
+## 12. Project Screenshots
+
+### Automation Workflow
+![Make.com Workflow](screenshots/make-workflow.png)
+
+### Ticket Tracking
+![Google Sheets](screenshots/google-sheet.png)
+
+### High Priority Email
+![High Priority Email](screenshots/high-priority-email.png)
+
+### Normal Priority Email
+![Normal Priority Email](screenshots/normal-priority-email.png)
+
+### Customer Submission Form
+![Google Forms](screenshots/google-form.png)
+
+## 13. Project Documentation
+
+Detailed documentation is available below:
+
+- [Workflow Documentation](docs/workflow.md)
+- [System Architecture](docs/architecture.md)
+- [Testing Documentation](docs/testing.md)
+
+## 14. Key Learnings
+
+Through this project, I gained practical experience in:
+
+- Designing no-code automation workflows.
+- Integrating multiple applications.
+- Implementing conditional routing.
+- Mapping data between automation modules.
+- Using spreadsheet formulas for business logic.
+- Creating automated HTML email notifications.
+- Testing and debugging end-to-end workflows.
