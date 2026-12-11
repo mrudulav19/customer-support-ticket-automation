@@ -181,19 +181,22 @@ Built as a practical no-code automation project to demonstrate workflow design, 
 ## 12. Project Screenshots
 
 ### Automation Workflow
-![Make.com Workflow](screenshots/make-workflow.png)
+
 
 ### Ticket Tracking
-![Google Sheets](screenshots/google-sheet.png)
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/04cfef93-5a40-437b-9695-f89b12b2ff50" />
+
 
 ### High Priority Email
-![High Priority Email](screenshots/high-priority-email.png)
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/7901c4ba-fa5e-44c7-9ea1-6039e7f6d1dc" />
+
 
 ### Normal Priority Email
-![Normal Priority Email](screenshots/normal-priority-email.png)
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/bc6a8f3f-c43f-45bb-bbd0-23dab4c31013" />
+
 
 ### Customer Submission Form
-![Google Forms](screenshots/google-form.png)
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/bf79424c-e36a-4e0e-8d94-b2dddb2c5bbb" />
 
 ## 13. Project Documentation
 
