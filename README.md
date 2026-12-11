@@ -181,6 +181,7 @@ Built as a practical no-code automation project to demonstrate workflow design, 
 ## 12. Project Screenshots
 
 ### Automation Workflow
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/5934578e-3169-49e9-96dd-c851905b8b23" />
 
 
 ### Ticket Tracking
